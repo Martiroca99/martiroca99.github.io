@@ -1,0 +1,41 @@
+Store listing translations for "La neu en xifres"
+
+=== Spanish (es-ES) ===
+App name: La nieve en cifras
+Short description: La nieve del Pirineo catalán vista por satélite: mapa, cota y tendencias.
+Full description:
+La nieve en cifras muestra cuánta nieve hay en el Pirineo catalán a partir de las imágenes del satélite Sentinel-2 (Copernicus) y de datos abiertos oficiales.
+
+Qué encontrarás:
+• Hoy en el Pirineo: superficie nevada, cota de nieve y comparación con lo normal, siempre con la fecha de la imagen.
+• Mapa de la nieve sobre la ortofoto del ICGC, por zonas nivoclimáticas.
+• En la montaña: ficha de cada cima, estación de esquí e itinerario clásico con la nieve de hoy.
+• Espesor de nieve y viento de las estaciones automáticas del Meteocat (XEMA).
+• Salidas guardadas para consultarlas sin cobertura, con el GPS del móvil.
+• Avisos opcionales en el móvil.
+• Clima y tendencias desde 2000 (MODIS y ERA5-Land) y una crónica cada semana.
+• En catalán, castellano e inglés, sin registro y sin publicidad.
+
+Importante: esta app no es un boletín de peligro de aludes ni una previsión meteorológica. Antes de salir, consulta siempre el Butlletí de Perill d'Allaus y el Geoíndex Allaus del ICGC y la predicción del Meteocat.
+
+Hecha por Martí Roca Camps, geógrafo. Datos y mapas bajo licencia CC BY-NC 4.0.
+
+=== English (en-US) ===
+App name: Snow in Numbers
+Short description: Snow in the Catalan Pyrenees seen by satellite: map, snow line and trends.
+Full description:
+Snow in Numbers shows how much snow there is in the Catalan Pyrenees, from Sentinel-2 satellite images (Copernicus) and official open data.
+
+What you get:
+• Today in the Pyrenees: snow-covered area, snow line and % of normal, always with the image date.
+• Snow map over the ICGC orthophoto, by snow-climate zone.
+• In the mountains: a page for each peak, ski resort and classic ski touring route with today's snow.
+• Snow depth and wind from Meteocat automatic weather stations (XEMA).
+• Saved trips you can open without signal, with your phone's GPS.
+• Optional phone alerts.
+• Climate and trends since 2000 (MODIS and ERA5-Land) and a weekly snow report.
+• In Catalan, Spanish and English, with no sign-up and no ads.
+
+Important: this app is not an avalanche bulletin or a weather forecast. Before you go, always check the ICGC avalanche bulletin (BPA) and Geoíndex Allaus, and the Meteocat forecast.
+
+Made by Martí Roca Camps, geographer. Data and maps under CC BY-NC 4.0.
